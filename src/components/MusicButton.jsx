@@ -9,6 +9,7 @@ export default function MusicButton() {
   useEffect(() => {
     const a = audio.current;
 
+    // Start from the beginning whenever the website is opened or refreshed.
     a.currentTime = 0;
 
     const startMusic = () => {
@@ -19,10 +20,10 @@ export default function MusicButton() {
         .catch(() => setPlaying(false));
     };
 
-    // Attempt autoplay when the page loads.
+    // Try autoplay when the website loads.
     startMusic();
 
-    // Try again on the visitor's first interaction.
+    // If autoplay is blocked, start after the visitor interacts with the page.
     const handleInteraction = (e) => {
       if (e.target.closest?.(".music")) return;
       startMusic();
@@ -44,7 +45,6 @@ export default function MusicButton() {
 
     if (a.paused) {
       userPaused.current = false;
-
       a.play()
         .then(() => setPlaying(true))
         .catch(() => setPlaying(false));
@@ -59,10 +59,10 @@ export default function MusicButton() {
     <>
       <audio
         ref={audio}
-        src="/music/Music.mp4"
-        autoPlay
+        src="/music/Music.mpeg"
         loop
         preload="auto"
+        autoPlay
         onPlay={() => setPlaying(true)}
         onPause={() => setPlaying(false)}
       />
