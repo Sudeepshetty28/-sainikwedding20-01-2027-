@@ -6,7 +6,7 @@ const TEXT = {
     title: "Our Families",
     introAfter: false,
     bride: { heading: "Deeksha", intro: "Daughter of", father: "Sri. Sundar Shetty", mother: "Smt. Lalitha Shetty", place: "Perdoor" },
-    groom: { heading: "Sainik", intro: "Son of", father: "Sri.Kishan Shetty", mother: "Smt.Latha Shetty ", place: "Agumbe" },
+    groom: { heading: "Sainik", intro: "Son of", father: "Sri. Kishan Shetty", mother: "Smt. Latha Shetty ", place: "Agumbe" },
   },
   kn: {
     title: "ನಮ್ಮ ಕುಟುಂಬಗಳು",
