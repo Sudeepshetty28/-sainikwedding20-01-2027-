@@ -1019,6 +1019,56 @@ html[lang="kn"] .secret .muted {
   max-width: none;
   margin: 0;
 }
+/* Music button with left-side hint */
+.music-wrapper {
+  position: fixed;
+  z-index: 10;
+  right: max(1rem, env(safe-area-inset-right));
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.music-wrapper .music {
+  position: relative;
+  right: auto;
+  bottom: auto;
+  flex-shrink: 0;
+}
+
+.music-hint {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  background: #fff6dc;
+  color: #641b32;
+  padding: 9px 13px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  box-shadow: 0 3px 12px #0003;
+  animation: hintFloat 1.8s ease-in-out infinite;
+}
+
+.music-person {
+  font-size: 19px;
+}
+
+@keyframes hintFloat {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(-4px);
+  }
+}
+@media (max-width: 360px) {
+  .music-hint {
+    font-size: 10px;
+    padding: 7px 9px;
+  }
+}
 /* ==========================================================
    MEDIA QUERIES (smallest to largest)
    ========================================================== */

@@ -56,16 +56,24 @@ export default function MusicButton() {
   };
 
   return (
-    <>
-      <audio
-        ref={audio}
-        src="/music/Music.mp4"
-        autoPlay
-        loop
-        preload="auto"
-        onPlay={() => setPlaying(true)}
-        onPause={() => setPlaying(false)}
-      />
+  <>
+    <audio
+      ref={audio}
+      src="/music/Music.mp4"
+      autoPlay
+      loop
+      preload="auto"
+      onPlay={() => setPlaying(true)}
+      onPause={() => setPlaying(false)}
+    />
+
+    <div className="music-wrapper">
+      {!playing && (
+        <div className="music-hint">
+          <span className="music-person">👋</span>
+          <span>Tap me to listen with music</span>
+        </div>
+      )}
 
       <button
         className={"music" + (playing ? " on" : "")}
@@ -74,6 +82,7 @@ export default function MusicButton() {
       >
         ♪
       </button>
-    </>
-  );
+    </div>
+  </>
+);
 }
