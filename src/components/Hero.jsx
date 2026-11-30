@@ -42,6 +42,8 @@ export default function Hero() {
       <p className="at">
         <i>{t.at}</i>&nbsp;&nbsp;{t.venue}
       </p>{" "}
+            <img className="orn" src="/images/scene.png" alt="" onError={hide} />
+
       <img className="orn" src="/images/divider.png" alt="" onError={hide} />
     </section>
   );
