@@ -269,21 +269,7 @@ section {
   color: #000000 !important;
   font-size: 1.15em;
 }
-.music {
-  position: fixed;
-}
 
-.music:not(.on)::after {
-  content: "";
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  width: 22px;
-  height: 2.5px;
-  background: white;
-  border-radius: 5px;
-  transform: translate(-50%, -50%) rotate(-55deg);
-}
 .invite {
   max-width: 640px;
   margin: 0 auto;
@@ -858,136 +844,99 @@ html[lang="kn"] .closing-title {
   font-size: clamp(1.5rem, 7vw, 2rem);
 }
 
+
 /* ---------- music button (bottom right) ---------- */
 .music {
   position: fixed;
   z-index: 10;
   right: max(1rem, env(safe-area-inset-right));
   bottom: max(1rem, env(safe-area-inset-bottom));
+
   width: 56px;
   height: 56px;
   border-radius: 50%;
   border: 2px solid #f3dc8a;
+
   background: var(--maroon);
   color: #fff6dc;
   font-size: 1.2rem;
+
   cursor: pointer;
+  display: grid;
+  place-items: center;
+
   box-shadow: 0 6px 18px #0004;
+  -webkit-tap-highlight-color: transparent;
+  appearance: none;
+  outline: none;
 }
+
+/* Blinking circular glow while music is playing */
 @keyframes pulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(122, 39, 72, 0.25);
+  }
   50% {
-    box-shadow: 0 0 0 20px #7a274899;
+    box-shadow: 0 0 0 12px rgba(122, 39, 72, 0.65);
   }
 }
+
 .music.on {
-  animation: pulse 2s ease-in-out infinite;
+  animation: pulse 1.5s ease-in-out infinite;
 }
 
-/* ---------- language button (top right) ---------- */
-.lang-btn {
-  position: fixed;
-  z-index: 20;
-  top: max(0.8rem, env(safe-area-inset-top));
-  right: max(0.8rem, env(safe-area-inset-right));
-  font-family: "Noto Serif Kannada", "Marcellus", serif;
-  font-size: 0.95rem;
-  padding: 0.45rem 1rem;
-  border-radius: 999px;
-  border: 1.5px solid #f3dc8a;
-  background: var(--maroon);
-  color: #fff6dc;
-  cursor: pointer;
-  box-shadow: 0 4px 14px #0003;
+/* Slash when music is paused */
+.music:not(.on)::after {
+  content: "";
+  position: absolute;
+  width: 25px;
+  height: 2.5px;
+  background: white;
+  border-radius: 5px;
+  transform: rotate(-55deg);
+  pointer-events: none;
 }
 
-/* ---------- Kannada typography ---------- */
-/* Pinyon Script and Marcellus have no Kannada letters, so use a Kannada font */
-html[lang="kn"] body,
-html[lang="kn"] body * {
-  font-family: "Noto Serif Kannada", serif;
-}
-html[lang="kn"] body {
-  line-height: 1.7;
-}
-html[lang="kn"] i {
-  font-style: normal;
-}
-html[lang="kn"] .script {
-  font-weight: 600;
-  line-height: 1.35;
-  font-size: clamp(2.8rem, 13vw, 4.2rem);
-}
-html[lang="kn"] .script.sm {
-  font-size: clamp(1.8rem, 8vw, 2.4rem);
-}
-html[lang="kn"] .and {
-  font-size: 1.2rem;
-}
-html[lang="kn"] .blessing {
-  letter-spacing: 0;
-}
-html[lang="kn"] .title {
-  font-size: clamp(1.6rem, 7vw, 2.2rem);
-  line-height: 1.5;
-}
-html[lang="kn"] .name {
-  font-size: 1.1rem;
-}
-html[lang="kn"] .date {
-  font-size: clamp(1.2rem, 5.5vw, 1.6rem);
-}
-html[lang="kn"] .box b {
-  font-family: "Marcellus", serif;
-}
-html[lang="kn"] .btn {
-  font-size: 0.9rem;
-}
-html[lang="kn"] .f-intro {
-  letter-spacing: 0;
-  text-transform: none;
-  font-size: 1rem;
-}
-html[lang="kn"] .f-name {
-  font-size: 1.1rem;
-  line-height: 1.7;
-}
-html[lang="kn"] .invite-small {
-  letter-spacing: 0;
-  text-transform: none;
-  font-size: 1rem;
-}
-html[lang="kn"] .invite-names {
-  font-weight: 600;
-  font-size: clamp(2.2rem, 10vw, 3.2rem);
-  line-height: 1.5;
-}
-html[lang="kn"] .invite-title {
-  line-height: 1.5;
-  font-size: clamp(1.7rem, 7.5vw, 2.3rem);
-}
-html[lang="kn"] .invite-text,
-html[lang="kn"] .invite-line {
-  line-height: 1.8;
-}
-html[lang="kn"] .secret .name {
-  font-size: 1.02rem;
-  line-height: 1.5;
-}
-html[lang="kn"] .secret .muted {
-  font-size: 0.9rem;
-  line-height: 1.5;
-}
-.closing-art {
-  width: 100vw;
-  margin-left: calc(50% - 50vw);
-  position: relative;
+/* Mobile: keep the glow perfectly circular */
+@media (max-width: 600px) {
+  .music {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    overflow: visible;
+    -webkit-appearance: none;
+    appearance: none;
+  }
+
+  .music.on {
+    animation: pulse 1.5s ease-in-out infinite;
+  }
 }
 
-.closing-art .scene {
-  width: 100%;
-  max-width: none;
-  margin: 0;
+/* Tablets and larger screens */
+@media (min-width: 601px) {
+  .music {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+  }
 }
+
+/* Touch devices */
+@media (pointer: coarse) {
+  .music {
+    border-radius: 50%;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .music.on {
+    animation: none;
+  }
+}
+
 /* ==========================================================
    MEDIA QUERIES (smallest to largest)
    ========================================================== */
