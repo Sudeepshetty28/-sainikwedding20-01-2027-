@@ -876,7 +876,7 @@ html[lang="kn"] .closing-title {
 }
 @keyframes pulse {
   50% {
-    box-shadow: 0 0 0 20px #7a274899;
+    box-shadow: 0 0 0 20px #7a274822;
   }
 }
 .music.on {
