@@ -5,7 +5,7 @@ const TEXT = {
     title: "Celebration Details",
     events: [
       { name: "Muhurtham", time: "12.05 PM", note: "The wedding ceremony" },
-      { name: "Lunch", time: "00:00 PM", note: "Traditional feast" },
+      { name: "Lunch", time: "12:30 PM", note: "Traditional feast" },
     ],
     notes: [
       "Parking is available near the venue.",
@@ -16,7 +16,7 @@ const TEXT = {
     title: "ಸಮಾರಂಭದ ವಿವರಗಳು",
     events: [
       { name: "ಮುಹೂರ್ತ", time: "ಮಧ್ಯಾಹ್ನ 12:05 ಗಂಟೆಗೆ", note: "ವಿವಾಹ ಸಮಾರಂಭ" },
-      { name: "ಭೋಜನ", time: "ಮಧ್ಯಾಹ್ನ 00:00", note: "ಸಾಂಪ್ರದಾಯಿಕ ಊಟ" },
+      { name: "ಭೋಜನ", time: "ಮಧ್ಯಾಹ್ನ 12:30 ಗಂಟೆಗೆ", note: "ಸಾಂಪ್ರದಾಯಿಕ ಊಟ" },
     ],
     notes: [
       "ಸ್ಥಳದ ಬಳಿ ವಾಹನ ನಿಲುಗಡೆ ಲಭ್ಯವಿದೆ.",
