@@ -148,6 +148,11 @@ section {
   max-width: 340px;
   margin-top: 1.4rem;
 }
+/* Make the wedding illustration cover the full screen width */
+.hero img.orn:nth-of-type(2) {
+  width: 100vw;
+  max-width: none;
+}
 .ganesha {
   width: clamp(62px, 17vw, 96px);
   max-width: none;
