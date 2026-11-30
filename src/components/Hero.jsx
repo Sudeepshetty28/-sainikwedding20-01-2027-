@@ -8,7 +8,7 @@ const TEXT = {
     and: "Weds",
     dateText: "Wed, 20/01/2027",
     at: "at",
-    venue: "Bunt's Sangha Perdoor",
+    venue: "Buntara Bhavana, Perdoor",
   },
   kn: {
     blessing: "|| ಶ್ರೀ ಗಣೇಶಾಯ ನಮಃ ||",
@@ -17,7 +17,7 @@ const TEXT = {
     and: "ಮತ್ತು",
     dateText: "ಬುಧ,  ೨೦/೦೧/೨೦೨೭",
     at: "ಸ್ಥಳ:",
-    venue: "ಬಂಟರ ಸಂಘ ಪೆರ್ಡೂರು",
+    venue: " ಬಂಟರ ಭವನ, ಪೆರ್ಡೂರು",
   },
 };
 

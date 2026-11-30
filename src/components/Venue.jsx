@@ -10,7 +10,7 @@ const TEXT = {
   en: {
     title: "Venue",
     eventTitle: "Wedding of Deeksha and Sainik",
-    venueName: "Bunt's Sangha",
+    venueName: "Buntara Bhavana, Perdoor",
     address: "Perdoor",
     directions: "Get Directions",
     google: "Add to Google Calendar",
@@ -18,7 +18,7 @@ const TEXT = {
   kn: {
     title: "ಸ್ಥಳ",
     eventTitle: "ದೀಕ್ಷಾ ಮತ್ತು ಸೈನಿಕ್ ವಿವಾಹ",
-    venueName: "ಬಂಟರ ಸಂಘ",
+    venueName: " ಬಂಟರ ಭವನ, ಪೆರ್ಡೂರು",
     address: "ಪೆರ್ಡೂರು",
     directions: "ದಾರಿ ತೋರಿಸಿ",
     google: "ಗೂಗಲ್ ಕ್ಯಾಲೆಂಡರ್‌ಗೆ ಸೇರಿಸಿ",

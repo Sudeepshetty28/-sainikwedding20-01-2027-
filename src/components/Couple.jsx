@@ -5,21 +5,19 @@ import { useLang } from "./LanguageContext.jsx";
 const TEXT = {
   en: {
     small: "Together with our families",
-    title: "The Couple",
     line: "Two families, one blessing-filled beginning",
     invite: "request the pleasure of your company at the wedding of",
     names: "Deeksha & Sainik",
     dateText: "Wednesday, 20 January 2027",
-    venue: "Bunt's Sangha, Perdoor",
+    venue: "Buntara Bhavana, Perdoor ",
   },
   kn: {
     small: "ನಮ್ಮ ಕುಟುಂಬಗಳೊಂದಿಗೆ",
-    title: "ವಧು-ವರರು",
     line: "ಎರಡು ಕುಟುಂಬಗಳು, ಆಶೀರ್ವಾದಗಳಿಂದ ತುಂಬಿದ ಒಂದು ಹೊಸ ಆರಂಭ",
     invite: "ವಿವಾಹ ಮಹೋತ್ಸವಕ್ಕೆ ತಮ್ಮನ್ನು ಆದರದಿಂದ ಆಹ್ವಾನಿಸುತ್ತೇವೆ",
     names: "ದೀಕ್ಷಾ & ಸೈನಿಕ್",
     dateText: "ಬುಧವಾರ, 20 ಜನವರಿ 2027",
-    venue: "ಬಂಟರ ಸಂಘ, ಪೆರ್ಡೂರು",
+    venue: "ಬಂಟರ ಭವನ, ಪೆರ್ಡೂರು",
   },
 };
 
