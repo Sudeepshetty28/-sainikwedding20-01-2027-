@@ -7,7 +7,7 @@ const TEXT = {
     small: "Together with our families",
     line: "Two families, one blessing-filled beginning",
     invite: "request the pleasure of your company at the wedding of",
-    names: "D",
+    names: "Sainik & Deeksha",
     dateText: "Wednesday, 20 January 2027",
     venue: "Buntara Bhavana, Perdoor ",
   },
