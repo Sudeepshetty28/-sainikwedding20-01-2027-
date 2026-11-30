@@ -60,8 +60,8 @@ export default function Families() {
     <section className="section">
       <h2 className="title">{t.title}</h2>
       <div className="families">
-        <FamilyCard p={t.bride} after={t.introAfter} />
         <FamilyCard p={t.groom} after={t.introAfter} />
+         <FamilyCard p={t.bride} after={t.introAfter} />
         <Heart />
       </div>
     </section>
