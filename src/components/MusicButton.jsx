@@ -1,10 +1,29 @@
-import { useRef, useState } from "react";
+
+import { useRef, useState, useEffect } from "react";
 import { useLang } from "./LanguageContext.jsx";
 
 export default function MusicButton() {
   const audio = useRef(null);
   const { lang } = useLang();
   const [playing, setPlaying] = useState(false);
+  const [showHint, setShowHint] = useState(true);
+
+  useEffect(() => {
+    const footer = document.querySelector(".closing-credit");
+
+    if (!footer) return;
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        setShowHint(!entry.isIntersecting);
+      },
+      { threshold: 0.1 }
+    );
+
+    observer.observe(footer);
+
+    return () => observer.disconnect();
+  }, []);
 
   const toggle = (e) => {
     e.stopPropagation();
@@ -33,7 +52,7 @@ export default function MusicButton() {
       />
 
       <div className="music-wrapper">
-        {!playing && (
+        {!playing && showHint && (
           <div className="music-hint">
             <span className="music-person">👋</span>
             <span>

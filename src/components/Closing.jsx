@@ -1,4 +1,6 @@
+
 import { useLang } from "./LanguageContext.jsx";
+
 // SECTION 8: closing blessing. Edit the text in both languages below.
 const TEXT = {
   en: {
@@ -18,23 +20,43 @@ const TEXT = {
 };
 
 export default function Closing() {
-  const t = TEXT[useLang().lang];
+const { lang } = useLang();
+const t = TEXT[lang];
   const hide = (e) => (e.currentTarget.style.display = "none");
-  return (
-    <section className="closing">
-      <div className="closing-text">
-        <img className="ganesha" src="/images/ganesha.png" alt="Lord Ganesha" onError={hide} />
-        <p className="closing-small">{t.small}</p>
-        <p className="closing-script">{t.script}</p>
-        <p className="closing-title">{t.title}</p>
-        <h2 className="script closing-names">{t.names}</h2>
-        <p className="muted">{t.families}</p>
-      </div>
 
-      <div className="closing-art">
-        <img className="parrot" src="/images/parrot.png" alt="" aria-hidden="true" onError={hide} />
-        <img className="scene" src="/images/closing.webp" alt="" onError={hide} />
-      </div>
-    </section>
+  return (
+    <>
+      <section className="closing">
+        <div className="closing-text">
+          <img className="ganesha" src="/images/ganesha.png" alt="Lord Ganesha" onError={hide} />
+          <p className="closing-small">{t.small}</p>
+          <p className="closing-script">{t.script}</p>
+          <p className="closing-title">{t.title}</p>
+          <h2 className="script closing-names">{t.names}</h2>
+          <p className="muted">{t.families}</p>
+        </div>
+
+        <div className="closing-art">
+          <img className="parrot" src="/images/parrot.png" alt="" aria-hidden="true" onError={hide} />
+          <img className="scene" src="/images/closing.webp" alt="" onError={hide} />
+        </div>
+      </section>
+
+      <footer className="closing-credit">
+  <p className={`credit-label ${lang === "en" ? "credit-en" : ""}`}>
+    A CREATION BY
+  </p>
+
+  <h3 className={lang === "en" ? "credit-en" : ""}>
+    Sudeep Shetty
+  </h3>
+
+  <p className={`credit-role ${lang === "en" ? "credit-en" : ""}`}>
+    Web Developer | Creative Developer
+  </p>
+
+  <div className="credit-line"></div>
+</footer>
+    </>
   );
 }
