@@ -1437,7 +1437,7 @@ html[lang="kn"] .secret .muted {
 
 
 
-/* Developer credit footer */
+/* Developer credit footer - same styling in both languages */
 .closing-credit {
   width: 100%;
   box-sizing: border-box;
@@ -1449,12 +1449,17 @@ html[lang="kn"] .secret .muted {
   justify-content: center;
   gap: 8px;
   text-align: center;
+  font-family: "Noto Serif Kannada", serif !important;
+}
+
+.closing-credit * {
+  font-family: "Noto Serif Kannada", serif !important;
 }
 
 .closing-credit .credit-label {
   margin: 0;
   color: #777777;
-  font-size: 11px;
+  font-size: 13px;
   font-weight: 600;
   letter-spacing: 2px;
 }
@@ -1462,14 +1467,14 @@ html[lang="kn"] .secret .muted {
 .closing-credit h3 {
   margin: 0;
   color: #252525;
-  font-size: 22px;
+  font-size: 28px;
   font-weight: 700;
 }
 
 .closing-credit .credit-role {
   margin: 0;
   color: #777777;
-  font-size: 12px;
+  font-size: 16px;
 }
 
 .closing-credit .credit-line {
@@ -1478,19 +1483,12 @@ html[lang="kn"] .secret .muted {
   background: #b18b53;
   margin-top: 5px;
 }
+
 /* Developer credit - Tablet */
 @media (max-width: 768px) {
   .closing-credit {
     padding: 24px 14px;
     gap: 7px;
-  }
-
-  .closing-credit h3 {
-    font-size: 20px;
-  }
-
-  .closing-credit .credit-role {
-    font-size: 11px;
   }
 }
 
@@ -1502,50 +1500,19 @@ html[lang="kn"] .secret .muted {
   }
 
   .closing-credit .credit-label {
-    font-size: 10px;
+    font-size: 13px;
     letter-spacing: 1.5px;
   }
 
   .closing-credit h3 {
-    font-size: 18px;
+    font-size: 24px;
   }
 
   .closing-credit .credit-role {
-    font-size: 10px;
+    font-size: 13px;
   }
 
   .closing-credit .credit-line {
     width: 36px;
-  }
-}
-
-
-/* English footer font size */
-
-.closing-credit .credit-en.credit-label {
-  font-size: 15px;
-}
-
-.closing-credit h3.credit-en {
-  font-size: 28px;
-}
-
-.closing-credit .credit-en.credit-role {
-  font-size: 16px;
-}
-
-/* English footer - Mobile */
-
-@media (max-width: 480px) {
-  .closing-credit .credit-en.credit-label {
-    font-size: 13px;
-  }
-
-  .closing-credit h3.credit-en {
-    font-size: 24px;
-  }
-
-  .closing-credit .credit-en.credit-role {
-    font-size: 13px;
   }
 }

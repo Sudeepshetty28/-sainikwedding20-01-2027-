@@ -42,16 +42,12 @@ const t = TEXT[lang];
         </div>
       </section>
 
-      <footer className="closing-credit">
-  <p className={`credit-label ${lang === "en" ? "credit-en" : ""}`}>
-    A CREATION BY
-  </p>
+    <footer className="closing-credit">
+  <p className="credit-label">A CREATION BY</p>
 
-  <h3 className={lang === "en" ? "credit-en" : ""}>
-    Sudeep Shetty
-  </h3>
+  <h3>Sudeep Shetty</h3>
 
-  <p className={`credit-role ${lang === "en" ? "credit-en" : ""}`}>
+  <p className="credit-role">
     Web Developer | Creative Developer
   </p>
 
