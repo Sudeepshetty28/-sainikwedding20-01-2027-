@@ -1523,29 +1523,29 @@ html[lang="kn"] .secret .muted {
 /* English footer font size */
 
 .closing-credit .credit-en.credit-label {
-  font-size: 13px;
+  font-size: 15px;
 }
 
 .closing-credit h3.credit-en {
-  font-size: 24px;
+  font-size: 28px;
 }
 
 .closing-credit .credit-en.credit-role {
-  font-size: 14px;
+  font-size: 16px;
 }
 
 /* English footer - Mobile */
 
 @media (max-width: 480px) {
   .closing-credit .credit-en.credit-label {
-    font-size: 11px;
+    font-size: 13px;
   }
 
   .closing-credit h3.credit-en {
-    font-size: 20px;
+    font-size: 24px;
   }
 
   .closing-credit .credit-en.credit-role {
-    font-size: 11px;
+    font-size: 13px;
   }
 }
