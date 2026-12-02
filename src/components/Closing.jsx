@@ -43,7 +43,7 @@ const t = TEXT[lang];
       </section>
 
     <footer className="closing-credit">
-  <p className="credit-label">A CREATION BY</p>
+  <p className="credit-label">Crafted with ❤️</p>
 
   <h3>Sudeep Shetty</h3>
 
