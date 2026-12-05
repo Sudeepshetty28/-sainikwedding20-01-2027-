@@ -9,6 +9,7 @@ import MoreDetails from "./components/MoreDetails.jsx";
 import ScratchCard from "./components/ScratchCard.jsx";
 import Closing from "./components/Closing.jsx";
 import MusicButton from "./components/MusicButton.jsx";
+import { Analytics } from "@vercel/analytics/react";
 
 export default function App() {
   return (
@@ -25,6 +26,7 @@ export default function App() {
         <MusicButton />
       </main>
       <LanguageButton />
+      <Analytics />
     </LangProvider>
   );
 }
