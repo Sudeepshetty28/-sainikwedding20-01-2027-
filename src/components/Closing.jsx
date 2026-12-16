@@ -44,8 +44,8 @@ const t = TEXT[lang];
 
    <footer className="closing-credit">
   <p className="credit-role">
-    Designed &amp; Developed by Sudeep Shetty © 2027
-  </p>
+  Designed &amp; Developed by Sudeep Shetty © {new Date().getFullYear()}
+</p>
   <div className="credit-line"></div>
 </footer>
     </>
