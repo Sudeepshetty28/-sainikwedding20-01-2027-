@@ -5,8 +5,9 @@ import { useLang } from "./LanguageContext.jsx";
 export default function MusicButton() {
   const audio = useRef(null);
   const { lang } = useLang();
+
   const [playing, setPlaying] = useState(false);
-  const [showHint, setShowHint] = useState(true);
+  const [showMusic, setShowMusic] = useState(true);
 
   useEffect(() => {
     const footer = document.querySelector(".closing-credit");
@@ -15,9 +16,11 @@ export default function MusicButton() {
 
     const observer = new IntersectionObserver(
       ([entry]) => {
-        setShowHint(!entry.isIntersecting);
+        setShowMusic(!entry.isIntersecting);
       },
-      { threshold: 0.1 }
+      {
+        threshold: 0.01
+      }
     );
 
     observer.observe(footer);
@@ -51,26 +54,29 @@ export default function MusicButton() {
         onPause={() => setPlaying(false)}
       />
 
-      <div className="music-wrapper">
-        {!playing && showHint && (
-          <div className="music-hint">
-            <span className="music-person">👋</span>
-            <span>
-              {lang === "kn"
-                ? "ಸಂಗೀತ ಕೇಳಲು ಇಲ್ಲಿ ಒತ್ತಿ"
-                : "Tap me to listen with music"}
-            </span>
-          </div>
-        )}
+      {showMusic && (
+        <div className="music-wrapper">
+          {!playing && (
+            <div className="music-hint">
+              <span className="music-person">👋</span>
+              <span>
+                {lang === "kn"
+                  ? "ಸಂಗೀತ ಕೇಳಲು ಇಲ್ಲಿ ಒತ್ತಿ"
+                  : "Tap me to listen with music"}
+              </span>
+            </div>
+          )}
 
-        <button
-          className={"music" + (playing ? " on" : "")}
-          onClick={toggle}
-          aria-label={playing ? "Pause music" : "Play music"}
-        >
-          ♪
-        </button>
-      </div>
+          <button
+            className={"music" + (playing ? " on" : "")}
+            onClick={toggle}
+            aria-label={playing ? "Pause music" : "Play music"}
+          >
+            ♪
+          </button>
+        </div>
+      )}
     </>
   );
 }
+

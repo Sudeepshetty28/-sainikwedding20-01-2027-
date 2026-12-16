@@ -42,15 +42,10 @@ const t = TEXT[lang];
         </div>
       </section>
 
-    <footer className="closing-credit">
-  <p className="credit-label">Crafted with ❤️</p>
-
-  <h3>Sudeep Shetty</h3>
-
+   <footer className="closing-credit">
   <p className="credit-role">
-    Web Developer | Creative Developer
+    Designed &amp; Developed by Sudeep Shetty © 2027
   </p>
-
   <div className="credit-line"></div>
 </footer>
     </>
